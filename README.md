@@ -2,6 +2,11 @@
 
 **AgentForge AI** is an end-to-end AI Agent Factory built with Python, Streamlit, Pydantic, Pandas, and SQLite. It guides non-technical and technical users through the complete agent-building lifecycle: conversational discovery, requirement grounding, human approval checkpoints, safe configuration-driven agent generation, permission-controlled tool execution, automated evaluation (>= 20 domain-specific test cases), bounded self-improvement loops, and technical reporting.
 
+## Demo Video (Silent End-to-End Walkthrough)
+
+- **Watch / Download MP4 (~3m 57s, 720p, No Audio):** [assets/agentforge_demo.mp4](assets/agentforge_demo.mp4)
+- **GitHub Link:** https://github.com/TisaChoudhary/Ocean-AI-/blob/main/assets/agentforge_demo.mp4
+
 ---
 
 ## 1. Problem Statement
