@@ -4,8 +4,8 @@
 
 ## Demo Video (Silent End-to-End Walkthrough)
 
-- **Watch / Download MP4 (~3m 57s, 720p, No Audio):** [assets/agentforge_demo.mp4](assets/agentforge_demo.mp4)
-- **GitHub Link:** https://github.com/TisaChoudhary/Ocean-AI-/blob/main/assets/agentforge_demo.mp4
+- **Watch / Download MP4 (~3m 57s, 720p, No Audio):** [Watch Raw MP4](https://raw.githubusercontent.com/TisaChoudhary/Ocean-AI-/main/assets/agentforge_demo.mp4)
+- **Repository File:** [assets/agentforge_demo.mp4](assets/agentforge_demo.mp4)
 
 ---
 
