@@ -1,0 +1,13 @@
+date,quarter,region,category,product,units_sold,unit_price,revenue,cost,profit,sales_rep
+2026-01-15,Q1-2026,North America,SaaS,AgentCore Pro,42,499.00,20958.00,4191.60,16766.40,Maya Patel
+2026-02-10,Q1-2026,Europe,SaaS,AgentCore Pro,28,499.00,13972.00,2794.40,11177.60,Liam OConnor
+2026-03-18,Q1-2026,North America,Hardware,Edge Inference Box,15,1200.00,18000.00,10800.00,7200.00,Maya Patel
+2026-04-12,Q2-2026,Asia Pacific,SaaS,AgentCore Pro,35,499.00,17465.00,3493.00,13972.00,Kenji Sato
+2026-05-20,Q2-2026,Europe,Services,Enterprise Onboarding,8,2500.00,20000.00,8000.00,12000.00,Liam OConnor
+2026-06-25,Q2-2026,North America,SaaS,EvalSuite Addon,60,199.00,11940.00,2388.00,9552.00,Noah Brooks
+2026-07-14,Q3-2026,North America,SaaS,AgentCore Pro,50,499.00,24950.00,4990.00,19960.00,Maya Patel
+2026-08-19,Q3-2026,Asia Pacific,Hardware,Edge Inference Box,12,1200.00,14400.00,8640.00,5760.00,Kenji Sato
+2026-09-22,Q3-2026,Latin America,SaaS,EvalSuite Addon,30,199.00,5970.00,1194.00,4776.00,Sofia Alvarez
+2026-10-08,Q4-2026,Europe,SaaS,AgentCore Pro,44,499.00,21956.00,4391.20,17564.80,Liam OConnor
+2026-10-29,Q4-2026,North America,Services,Enterprise Onboarding,10,2500.00,25000.00,10000.00,15000.00,Noah Brooks
+2026-11-16,Q4-2026,Asia Pacific,SaaS,EvalSuite Addon,55,199.00,10945.00,2189.00,8756.00,Kenji Sato

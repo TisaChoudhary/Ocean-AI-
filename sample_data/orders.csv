@@ -1,0 +1,9 @@
+order_id,customer_name,customer_email,order_date,status,carrier,tracking_number,item_name,quantity,unit_price,total_amount,delivery_date,return_eligible,refund_status,notes
+ORD-1001,Alice Johnson,alice@example.com,2026-11-10,Delivered,UPS,1Z999AA101,Wireless Headphones,1,129.99,129.99,2026-11-14,true,None,Delivered to front porch
+ORD-1002,Bob Smith,bob@example.com,2026-11-18,Shipped,FedEx,FX88421002,Ergonomic Keyboard,1,149.50,149.50,2026-11-29,true,None,In transit - expected Nov 29
+ORD-1003,Carla Diaz,carla@example.com,2026-10-05,Delivered,USPS,9400111200,USB-C Hub,2,34.00,68.00,2026-10-09,false,None,Delivered 49 days ago - outside 30-day return window
+ORD-1004,David Lee,david@example.com,2026-11-22,Processing,Unassigned,Pending,4K Monitor Stand,1,89.00,89.00,,true,None,Preparing for dispatch within 24 hours
+ORD-1005,Eva Chen,eva@example.com,2026-11-02,Returned,UPS,1Z999AA105,Mechanical Mouse,1,79.99,79.99,2026-11-06,true,Refunded,Full refund of $79.99 issued on 2026-11-12
+ORD-1006,Frank Miller,frank@example.com,2026-11-20,Cancelled,None,None,Laptop Sleeve,1,29.99,29.99,,false,Refunded,Order cancelled prior to shipment; refund processed
+ORD-1007,Grace Park,grace@example.com,2026-11-15,Delivered,FedEx,FX88421007,Noise Cancelling Earbuds,1,199.00,199.00,2026-11-19,true,Pending Review,Return requested due to defective left earbud
+ORD-1008,Henry Wilson,henry@example.com,2026-11-25,Delayed,DHL,DHL7712008,Standing Desk Mat,1,64.00,64.00,2026-12-01,true,None,Weather delay at regional hub

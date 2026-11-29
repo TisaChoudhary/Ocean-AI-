@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local env
+.env
+.streamlit/secrets.toml
+
+# Local database & generated artifacts
+*.db
+*.sqlite
+*.sqlite3
+reports/*.json
+reports/*.csv
+reports/*.pdf
+!reports/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
